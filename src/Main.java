@@ -1,8 +1,8 @@
 public class Main {
     public static void main(String[] args) {
-        BonusMilesService service = new BonusMilesService();
-        int price = 10_000;
-        int miles = service.calculate(price); // должно получиться 500
-        System.out.println(miles);
+        BmiService service = new BmiService();
+
+        int bmi = service.calculate(1.87,98); // должно получиться 500
+        System.out.println(bmi);
     }
 }
